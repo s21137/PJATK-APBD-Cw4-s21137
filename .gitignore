@@ -52,3 +52,15 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+# IDE - JetBrains (Rider/IntelliJ)
+.idea/
+*.sln.iml
+
+# IDE - Visual Studio
+.vs/
+
+# Systemowe (macOS)
+.DS_Store
+
+# Inne
+[Tt]humbs.db
